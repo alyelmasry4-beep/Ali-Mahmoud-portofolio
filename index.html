@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علي جمال - Accountant & Designer</title>
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-pink: #ff7e7e; 
+            --soft-green: #c1e899;   
+            --dark-blue: #2c3e50;
+            --light-bg: #fdfdfd;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--dark-blue);
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            background: var(--primary-pink) !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 15px 0;
+        }
+        .navbar-brand { font-weight: 900; font-size: 1.8rem; color: white !important; }
+        .nav-link { color: white !important; font-weight: 700; margin-left: 20px; transition: 0.3s; }
+        .nav-link:hover { opacity: 0.8; transform: translateY(-2px); }
+
+        .hero { padding: 80px 0; position: relative; overflow: hidden; }
+        .intro-card {
+            background-color: var(--soft-green);
+            border-radius: 40px;
+            padding: 50px;
+            box-shadow: 20px 20px 60px #d9d9d9, -20px -20px 60px #ffffff;
+            transition: 0.4s;
+        }
+        .intro-card:hover { transform: translateY(-10px); }
+
+        .img-container {
+            position: relative;
+            max-width: 380px;
+            margin: auto;
+        }
+        .profile-img {
+            width: 100%;
+            border-radius: 40px;
+            border: 8px solid white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: 0.5s;
+        }
+        .img-container::before {
+            content: '';
+            position: absolute;
+            top: -15px; right: -15px;
+            width: 100%; height: 100%;
+            background: var(--primary-pink);
+            border-radius: 40px;
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        .btn-download {
+            background: var(--primary-pink);
+            color: white;
+            padding: 15px 45px;
+            border-radius: 50px;
+            font-size: 1.4rem;
+            font-weight: 800;
+            display: inline-block;
+            margin-top: 30px;
+            border: none;
+            box-shadow: 0 10px 20px rgba(255, 126, 126, 0.4);
+            transition: 0.3s;
+            text-decoration: none;
+        }
+        .btn-download:hover {
+            background: var(--dark-blue);
+            color: white;
+            transform: scale(1.05);
+            text-decoration: none;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .skills-sec { background: var(--primary-pink); padding: 70px 0; color: white; border-radius: 50px 50px 0 0; }
+        .skill-item { margin-bottom: 25px; }
+        .progress { height: 35px; border-radius: 20px; background: rgba(255,255,255,0.2); border: 2px solid white; }
+        .progress-bar { font-weight: 900; font-size: 1rem; border-radius: 20px; }
+        
+        .bg-y { background-color: #f1c40f !important; }
+        .bg-b { background-color: #3498db !important; }
+        .bg-g { background-color: #2ecc71 !important; }
+        .bg-p { background-color: #9b59b6 !important; }
+
+        .contact-box {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            border-top: 10px solid var(--soft-green);
+        }
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px; height: 60px;
+            background: var(--soft-green);
+            color: var(--dark-blue);
+            border-radius: 15px;
+            margin: 10px;
+            font-size: 1.5rem;
+            transition: 0.3s;
+        }
+        .contact-link:hover {
+            background: var(--primary-pink);
+            color: white;
+            transform: rotate(15deg);
+        }
+
+        footer { background: var(--dark-blue); color: white; padding: 30px; text-align: center; margin-top: 50px; }
+
+        @media (max-width: 768px) { .intro-card { padding: 30px; } .hero { text-align: center; } }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">ALI GAMAL</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link" href="#About">من أنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Skills">مهاراتي</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Contact">تواصل معي</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero container" id="About">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <div class="intro-card shadow">
+                    <h1 class="font-weight-black" style="font-size: 3rem;">مرحباً، أنا علي جمال</h1>
+                    <h3 class="text-muted mb-4">محاسب محترف & مصمم مبدع</h3>
+                    <p class="lead" style="line-height: 2;">
+                        لدي خبرة تزيد عن 10 سنوات في المحاسبة والمقاولات (مصر والسعودية)، 
+                        بالإضافة إلى شغفي الكبير في <b>تصميم الجرافيك وتطوير المواقع</b>. 
+                        أجمع بين دقة الأرقام وجمال التصميم لتقديم أفضل النتائج.
+                    </p>
+                    
+                    <a href="1ali gamal  resume new(1)1.pdf" download class="btn-download">
+                        <i class="fa-solid fa-cloud-arrow-down ml-2"></i> تحميل سيرة ذاتية (CV)
+                    </a>
+
+                    <div class="mt-4">
+                        <a href="https://wa.me/201223111572" target="_blank" class="contact-link shadow-sm"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:alyelimary841@gmail.com" class="contact-link shadow-sm"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:+201223111572" class="contact-link shadow-sm"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                <div class="img-container">
+                    <img src="c3f84c9f-bd90-4443-8572-eafb3db39bd3.jpg" alt="علي جمال" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-sec" id="Skills">
+        <div class="container">
+            <h2 class="text-center font-weight-bold mb-5">مهاراتي الاحترافية</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between"><span class="h5">المحاسبة والبرامج المالية</span> <span>95%</span></div>
+                        <div class="progress"><div class="progress-bar bg-y" style="width: 95%"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between"><span class="h5">تصميم الجرافيك (Adobe)</span> <span>90%</span></div>
+                        <div class="progress"><div class="progress-bar bg-g" style="width: 90%"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between"><span class="h5">تطوير المواقع (Web Design)</span> <span>85%</span></div>
+                        <div class="progress"><div class="progress-bar bg-b" style="width: 85%"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="d-flex justify-content-between"><span class="h5">إدارة المشاريع</span> <span>81%</span></div>
+                        <div class="progress"><div class="progress-bar bg-p" style="width: 81%"></div></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 py-5" id="Contact">
+        <div class="text-center mb-5">
+            <h2 class="font-weight-bold color-pink">تواصل معي الآن</h2>
+            <p>سأكون سعيداً بالرد على استفساراتكم في أي وقت</p>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="contact-box shadow">
+                    <div class="row text-center">
+                        <div class="col-md-4 mb-4">
+                            <i class="fa-solid fa-map-location-dot fa-2x text-primary mb-2"></i>
+                            <h6>أكتوبر جاردنز، الجيزة</h6>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <i class="fa-solid fa-phone-volume fa-2x text-success mb-2"></i>
+                            <h6>01223111572</h6>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <i class="fa-solid fa-envelope-open-text fa-2x text-danger mb-2"></i>
+                            <h6>alyelmasry4@gmail.com</h6>
+                        </div>
+                    </div>
+                    <hr>
+                    <form class="mt-4">
+                        <div class="form-row">
+                            <div class="col"><input type="text" class="form-control" placeholder="الاسم"></div>
+                            <div class="col"><input type="email" class="form-control" placeholder="الإيميل"></div>
+                        </div>
+                        <textarea class="form-control mt-3" rows="4" placeholder="رسالتك..."></textarea>
+                        <button class="btn-download w-100 border-0 mt-3" type="button">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 تم التصميم بكل حب بواسطة علي جمال | جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
